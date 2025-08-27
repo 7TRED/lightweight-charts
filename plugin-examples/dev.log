@@ -1,0 +1,9 @@
+
+> dev
+> vite --config src/vite.config.js
+
+
+  VITE v6.3.4  ready in 292 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
